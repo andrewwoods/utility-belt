@@ -25,6 +25,6 @@
     },
     "require-dev": {
         "squizlabs/php_codesniffer": "*",
-        "phpunit/phpunit": "^8.3"
+        "phpunit/phpunit": "^8.3 || ^12.0"
     }
 }
